@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task Manager — Sign in exercise</title>
+    <link rel="stylesheet" href="login-form.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="card" aria-labelledby="sign-in-title">
+        <p class="eyebrow">Task Manager</p>
+        <h1 id="sign-in-title">Sign in</h1>
+        <p>Use your team account to continue.</p>
+
+        <form action="#" method="post">
+          <div class="field">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" autocomplete="email" required />
+          </div>
+
+          <div class="field">
+            <label for="password">Password</label>
+           
+            <input
+  id="password"
+  type="password"
+  aria-describedby="password-requirements"
+>
+
+<p id="password-requirements">
+  Password must contain at least 8 characters.
+</p>
+          </div>
+          
+  <div class="remember">
+  <input id="remember" type="checkbox">
+  <label for="remember">Remember me</label>
+</div>
+
+          <button type="submit">Sign in</button>
+        </form>
+
+        <p class="footer-text">New here? <a href="#register">Create an account</a></p>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,94 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #1e293b;
+  background: #f8fafc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.page-shell {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  padding: 1.5rem;
+}
+
+.card {
+  width: min(100%, 28rem);
+  border: 1px solid #cbd5e1;
+  border-radius: 0.75rem;
+  background: white;
+  padding: 2rem;
+  box-shadow: 0 0.75rem 2rem rgb(15 23 42 / 10%);
+}
+
+.eyebrow {
+  margin: 0;
+  color: #4f46e5;
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.field {
+  display: grid;
+  gap: 0.4rem;
+  margin-top: 1rem;
+}
+
+label {
+  font-weight: 600;
+}
+
+input,
+button {
+  min-height: 2.75rem;
+  border-radius: 0.4rem;
+  font: inherit;
+}
+
+input {
+  border: 1px solid #94a3b8;
+  padding: 0.5rem 0.75rem;
+}
+
+button {
+  width: 100%;
+  margin-top: 1.5rem;
+  border: 0;
+  background: #4f46e5;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  padding: auto;
+}
+
+input:focus-visible,
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid #f59e0b;
+  outline-offset: 3px;
+}
+
+.footer-text {
+  margin-bottom: 0;
+  text-align: center;
+}
+
+#remember {
+  width: 16px;
+  height: 16px;
+  margin-right: 8px;
+}
+.remember {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
