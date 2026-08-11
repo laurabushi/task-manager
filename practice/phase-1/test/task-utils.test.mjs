@@ -7,6 +7,7 @@ import {
   isOverdue,
   sortByDueDate,
   countByPriority,
+  completedPercentage,
 } from '../dist/task-utils.js';
 
 const tasks = [
@@ -101,4 +102,9 @@ test('counts tasks by priority, including URGENT', () => {
     HIGH: 1,
     URGENT: 2,
   });
+});
+
+test('calculates the percentage of completed tasks', () => {
+  assert.equal(completedPercentage(tasks), 25);
+  assert.equal(completedPercentage([]), 0);
 });

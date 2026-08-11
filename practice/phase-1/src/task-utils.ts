@@ -49,6 +49,17 @@ export function countByPriority(
 
   return counts;
 }
+export function completedPercentage(tasks: readonly Task[]): number {
+  if (tasks.length === 0) {
+    return 0;
+  }
+
+  const completedTasks = tasks.filter(
+    (task) => task.status === 'DONE',
+  ).length;
+
+  return (completedTasks / tasks.length) * 100;
+}
 
 export function filterTasks(tasks: readonly Task[], filters: TaskFilters): Task[] {
   return tasks.filter((task) => {
