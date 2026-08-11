@@ -75,6 +75,8 @@ export function sortByDueDate(tasks: readonly Task[]): Task[] {
   });
 }
 
+// A task due today is not overdue.
+// It becomes overdue only after its due date has passed.
 export function isOverdue(task: Task, referenceDate: string): boolean {
   return task.dueDate !== null && task.dueDate < referenceDate && task.status !== 'DONE';
 }

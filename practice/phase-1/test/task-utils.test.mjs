@@ -73,8 +73,10 @@ assert.deepEqual(sorted.map((task) => task.id), ['3', '4', '1', '2']);
 assert.deepEqual(tasks.map((task) => task.id), originalOrder);
 });
 
-test('treats unfinished tasks before the reference date as overdue', () => {
+test('treats tasks due today as not overdue', () => {
+  assert.equal(isOverdue(tasks[0], '2026-08-15'), false);
   assert.equal(isOverdue(tasks[0], '2026-08-16'), true);
+
   assert.equal(isOverdue(tasks[2], '2026-08-16'), false);
   assert.equal(isOverdue(tasks[1], '2026-08-16'), false);
 });
