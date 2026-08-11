@@ -33,6 +33,23 @@ export function countByStatus(tasks: readonly Task[]): Record<TaskStatus, number
   return counts;
 }
 
+export function countByPriority(
+  tasks: readonly Task[],
+): Record<TaskPriority, number> {
+  const counts: Record<TaskPriority, number> = {
+    LOW: 0,
+    MEDIUM: 0,
+    HIGH: 0,
+    URGENT: 0,
+  };
+
+  for (const task of tasks) {
+    counts[task.priority] += 1;
+  }
+
+  return counts;
+}
+
 export function filterTasks(tasks: readonly Task[], filters: TaskFilters): Task[] {
   return tasks.filter((task) => {
     const hasMatchingStatus = !filters.status || task.status === filters.status;

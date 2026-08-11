@@ -6,6 +6,7 @@ import {
   getTasksForAssignee,
   isOverdue,
   sortByDueDate,
+  countByPriority,
 } from '../dist/task-utils.js';
 
 const tasks = [
@@ -33,14 +34,22 @@ const tasks = [
     dueDate: '2026-08-10',
     assigneeName: 'Alex',
   },
+  {
+  id: '4',
+  title: 'Fix production bug',
+  status: 'TODO',
+  priority: 'URGENT',
+  dueDate: '2026-08-12',
+  assigneeName: 'Sara',
+},
 ];
 
 test('counts every known task status, including zero values', () => {
-  assert.deepEqual(countByStatus(tasks), {
-    TODO: 1,
-    IN_PROGRESS: 1,
-    DONE: 1,
-  });
+assert.deepEqual(countByStatus(tasks), {
+  TODO: 2,
+  IN_PROGRESS: 1,
+  DONE: 1,
+});
   assert.deepEqual(countByStatus([]), {
     TODO: 0,
     IN_PROGRESS: 0,
@@ -60,8 +69,8 @@ test('sorts by due date without mutating the input and places missing dates last
   const originalOrder = tasks.map((task) => task.id);
   const sorted = sortByDueDate(tasks);
 
-  assert.deepEqual(sorted.map((task) => task.id), ['3', '1', '2']);
-  assert.deepEqual(tasks.map((task) => task.id), originalOrder);
+assert.deepEqual(sorted.map((task) => task.id), ['3', '4', '1', '2']);
+assert.deepEqual(tasks.map((task) => task.id), originalOrder);
 });
 
 test('treats unfinished tasks before the reference date as overdue', () => {
@@ -81,4 +90,13 @@ test('gets tasks for an assignee without mutating the input', () => {
   );
 
   assert.deepEqual(tasks.map((task) => task.id), originalOrder);
+});
+
+test('counts tasks by priority, including URGENT', () => {
+  assert.deepEqual(countByPriority(tasks), {
+    LOW: 0,
+    MEDIUM: 1,
+    HIGH: 1,
+    URGENT: 2,
+  });
 });
