@@ -1,10 +1,7 @@
 import { useEffect, useState } from 'react';
 import './App.css';
 
-type HealthState =
-  | { kind: 'loading' }
-  | { kind: 'healthy'; service: string }
-  | { kind: 'error' };
+type HealthState = { kind: 'loading' } | { kind: 'healthy'; service: string } | { kind: 'error' };
 
 const apiBaseUrl = import.meta.env.VITE_API_URL ?? 'http://localhost:3000/api/v1';
 

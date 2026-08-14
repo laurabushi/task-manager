@@ -74,10 +74,10 @@ erDiagram
 
 ## Open design questions to resolve before the related phase
 
-| Question | Initial answer | Revisit when |
-|---|---|---|
-| Can a `MEMBER` create tasks? | Yes for the MVP, because teams commonly collaborate; project policy could be configurable later. | Roles phase |
-| Are deleted tasks restorable? | No. Start with a hard delete; add soft deletion only with a recovery requirement. | Tasks phase |
-| Does a due date include a time? | Start with a date-only product rule; convert to an intentional UTC timestamp at API boundaries. | Tasks phase |
-| Can a manager change another manager? | No, unless explicitly granted later. Owners control elevated roles. | Membership phase |
-| Are user roles global? | Only `ADMIN` is global. Normal project capabilities use membership roles. | Authentication phase |
+| Question                              | Initial answer                                                                                   | Revisit when         |
+| ------------------------------------- | ------------------------------------------------------------------------------------------------ | -------------------- |
+| Can a `MEMBER` create tasks?          | Yes for the MVP, because teams commonly collaborate; project policy could be configurable later. | Roles phase          |
+| Are deleted tasks restorable?         | No. Start with a hard delete; add soft deletion only with a recovery requirement.                | Tasks phase          |
+| Does a due date include a time?       | Start with a date-only product rule; convert to an intentional UTC timestamp at API boundaries.  | Tasks phase          |
+| Can a manager change another manager? | No, unless explicitly granted later. Owners control elevated roles.                              | Membership phase     |
+| Are user roles global?                | Only `ADMIN` is global. Normal project capabilities use membership roles.                        | Authentication phase |

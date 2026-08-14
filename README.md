@@ -6,7 +6,7 @@ The application will support authenticated users, projects, project-specific rol
 
 ## Current status
 
-Phase 1 — web, TypeScript, testing, and SQL foundations — is active. Its hands-on labs are available in `practice/phase-1`. Phase 2 has been scaffolded but is paused until these foundations are complete.
+Phase 2 — monorepo and application skeleton — is complete. The React client, NestJS API, shared quality checks, and tested health-check flow are ready. Phase 3 will add local PostgreSQL and Prisma.
 
 ## Project documentation
 
@@ -19,6 +19,7 @@ Phase 1 — web, TypeScript, testing, and SQL foundations — is active. Its han
 - [Wireframes](docs/wireframes.md)
 - [Phase 0 checklist](docs/phase-0-checklist.md)
 - [Phase 1 workbook](docs/phase-1-workbook.md)
+- [Phase 2 checklist](docs/phase-2-checklist.md)
 
 ## Intended stack
 

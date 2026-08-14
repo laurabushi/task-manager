@@ -8,12 +8,12 @@ Phase 2 is paused while this workbook is completed. The generated React/NestJS s
 
 ## What is included
 
-| Lab | Files | Outcome |
-|---|---|---|
-| Semantic form | `practice/phase-1/web/` | Understand form labels, validation attributes, focus, and responsive CSS. |
+| Lab             | Files                               | Outcome                                                                                   |
+| --------------- | ----------------------------------- | ----------------------------------------------------------------------------------------- |
+| Semantic form   | `practice/phase-1/web/`             | Understand form labels, validation attributes, focus, and responsive CSS.                 |
 | Typed task data | `practice/phase-1/src/` and `test/` | Understand TypeScript types, immutable array transformations, dates, and automated tests. |
-| SQL model | `practice/phase-1/sql/` | Understand tables, keys, joins, constraints, aggregates, and transactions. |
-| Browser/network | This document | Inspect an HTTP request and distinguish the browser from the API. |
+| SQL model       | `practice/phase-1/sql/`             | Understand tables, keys, joins, constraints, aggregates, and transactions.                |
+| Browser/network | This document                       | Inspect an HTTP request and distinguish the browser from the API.                         |
 
 ## Lab 1 — Semantic HTML and CSS
 

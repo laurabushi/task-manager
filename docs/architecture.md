@@ -45,13 +45,13 @@ sequenceDiagram
 
 ## Responsibility boundaries
 
-| Layer | Owns | Does not own |
-|---|---|---|
-| React | Interaction, routes, display, client-side form feedback, server-state cache | Trust decisions, database constraints |
-| Nest controller/DTO | HTTP transport, request validation, response codes | Complex business rules or raw persistence details |
-| Nest service/policy | Business rules, resource authorization, transaction boundaries | Button visibility and browser state |
-| Prisma | Typed database access and migration generation | Replacing database constraints or SQL understanding |
-| PostgreSQL | Data durability, relations, constraints, indexes, transactions | UI authorization affordances |
+| Layer               | Owns                                                                        | Does not own                                        |
+| ------------------- | --------------------------------------------------------------------------- | --------------------------------------------------- |
+| React               | Interaction, routes, display, client-side form feedback, server-state cache | Trust decisions, database constraints               |
+| Nest controller/DTO | HTTP transport, request validation, response codes                          | Complex business rules or raw persistence details   |
+| Nest service/policy | Business rules, resource authorization, transaction boundaries              | Button visibility and browser state                 |
+| Prisma              | Typed database access and migration generation                              | Replacing database constraints or SQL understanding |
+| PostgreSQL          | Data durability, relations, constraints, indexes, transactions              | UI authorization affordances                        |
 
 ## API conventions to decide before implementation
 

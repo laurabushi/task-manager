@@ -58,17 +58,17 @@ An exceptional platform-level role used to support the application. It is not th
 
 ## Key terms
 
-| Term | Meaning |
-|---|---|
-| User | A registered person with an account. |
-| Project | A collaborative workspace for related tasks. |
-| Membership | The relationship that gives a user access to a project. |
-| Project role | `OWNER`, `MANAGER`, or `MEMBER`, assigned per project. |
-| Task | A unit of work belonging to one project. |
-| Assignee | A current project member responsible for a task. |
-| Status | `TODO`, `IN_PROGRESS`, or `DONE`. |
-| Priority | `LOW`, `MEDIUM`, `HIGH`, or `URGENT`. |
-| Comment | A dated message on a task. |
+| Term         | Meaning                                                 |
+| ------------ | ------------------------------------------------------- |
+| User         | A registered person with an account.                    |
+| Project      | A collaborative workspace for related tasks.            |
+| Membership   | The relationship that gives a user access to a project. |
+| Project role | `OWNER`, `MANAGER`, or `MEMBER`, assigned per project.  |
+| Task         | A unit of work belonging to one project.                |
+| Assignee     | A current project member responsible for a task.        |
+| Status       | `TODO`, `IN_PROGRESS`, or `DONE`.                       |
+| Priority     | `LOW`, `MEDIUM`, `HIGH`, or `URGENT`.                   |
+| Comment      | A dated message on a task.                              |
 
 ## Success measures for the learning project
 

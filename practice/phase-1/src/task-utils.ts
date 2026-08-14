@@ -33,9 +33,7 @@ export function countByStatus(tasks: readonly Task[]): Record<TaskStatus, number
   return counts;
 }
 
-export function countByPriority(
-  tasks: readonly Task[],
-): Record<TaskPriority, number> {
+export function countByPriority(tasks: readonly Task[]): Record<TaskPriority, number> {
   const counts: Record<TaskPriority, number> = {
     LOW: 0,
     MEDIUM: 0,
@@ -54,9 +52,7 @@ export function completedPercentage(tasks: readonly Task[]): number {
     return 0;
   }
 
-  const completedTasks = tasks.filter(
-    (task) => task.status === 'DONE',
-  ).length;
+  const completedTasks = tasks.filter((task) => task.status === 'DONE').length;
 
   return (completedTasks / tasks.length) * 100;
 }
@@ -66,7 +62,8 @@ export function filterTasks(tasks: readonly Task[], filters: TaskFilters): Task[
     const hasMatchingStatus = !filters.status || task.status === filters.status;
     const hasMatchingPriority = !filters.priority || task.priority === filters.priority;
     const hasMatchingAssignee =
-      !filters.assigneeName || task.assigneeName?.toLowerCase() === filters.assigneeName.toLowerCase();
+      !filters.assigneeName ||
+      task.assigneeName?.toLowerCase() === filters.assigneeName.toLowerCase();
 
     return hasMatchingStatus && hasMatchingPriority && hasMatchingAssignee;
   });
@@ -91,12 +88,6 @@ export function sortByDueDate(tasks: readonly Task[]): Task[] {
 export function isOverdue(task: Task, referenceDate: string): boolean {
   return task.dueDate !== null && task.dueDate < referenceDate && task.status !== 'DONE';
 }
-export function getTasksForAssignee(
-  tasks: readonly Task[],
-  assigneeName: string,
-): Task[] {
-  return tasks.filter(
-    (task) =>
-      task.assigneeName?.toLowerCase() === assigneeName.toLowerCase(),
-  );
+export function getTasksForAssignee(tasks: readonly Task[], assigneeName: string): Task[] {
+  return tasks.filter((task) => task.assigneeName?.toLowerCase() === assigneeName.toLowerCase());
 }

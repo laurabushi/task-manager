@@ -14,13 +14,13 @@
 
 ## Local development tools — checked on 2026-08-10
 
-| Tool | Status | Required action |
-|---|---|---|
-| Node.js | Installed: `v24.14.1` | Keep it aligned with `.nvmrc`. |
-| npm | Installed: `11.11.0` through `npm.cmd` | PowerShell blocks `npm.ps1` under its current execution policy. Use `npm.cmd` for now, or intentionally change the current-user policy after understanding the security impact. |
-| Git | Installed: `2.55.0.windows.3` | Configure name/email if not already configured. |
-| Docker | Not available from the command line | Deliberately deferred to the Docker/deployment phase. |
-| PostgreSQL client | Not checked | Install PostgreSQL and a client before Phase 3; Docker is not required for the first database setup. |
+| Tool              | Status                                 | Required action                                                                                                                                                                 |
+| ----------------- | -------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Node.js           | Installed: `v24.14.1`                  | Keep it aligned with `.nvmrc`.                                                                                                                                                  |
+| npm               | Installed: `11.11.0` through `npm.cmd` | PowerShell blocks `npm.ps1` under its current execution policy. Use `npm.cmd` for now, or intentionally change the current-user policy after understanding the security impact. |
+| Git               | Installed: `2.55.0.windows.3`          | Configure name/email if not already configured.                                                                                                                                 |
+| Docker            | Not available from the command line    | Deliberately deferred to the Docker/deployment phase.                                                                                                                           |
+| PostgreSQL client | Not checked                            | Install PostgreSQL and a client before Phase 3; Docker is not required for the first database setup.                                                                            |
 
 ## Learner tasks before Phase 1
 
