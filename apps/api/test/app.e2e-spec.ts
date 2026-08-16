@@ -20,6 +20,7 @@ describe('AppController (e2e)', () => {
 
   it('/api/v1/health (GET)', () => {
     return request(app.getHttpServer()).get('/api/v1/health').expect(200).expect({
+      database: 'connected',
       service: 'task-manager-api',
       status: 'ok',
     });

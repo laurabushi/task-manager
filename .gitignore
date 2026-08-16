@@ -11,6 +11,7 @@ test-results/
 .env
 .env.*
 !.env.example
+!.env.test.example
 
 # Local tooling and operating-system files
 .DS_Store
